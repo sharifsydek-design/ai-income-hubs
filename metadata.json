@@ -1,0 +1,6 @@
+{
+  "name": "AI Income Hub",
+  "description": "Learn, Build & Earn with AI - Your ultimate roadmap and training hub to master AI tools, online courses, freelancing strategies, and monetize your digital skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
